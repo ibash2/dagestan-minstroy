@@ -1,0 +1,34 @@
+<div class="a11y-bar" id="a11y-bar" role="region" aria-label="Настройки версии для слабовидящих">
+  <div class="container a11y-bar__inner">
+    <span class="a11y-bar__lead">
+      <svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>
+      Версия для слабовидящих
+    </span>
+    <div class="a11y-bar__group" role="group" aria-label="Размер шрифта">
+      <span class="a11y-bar__label">Шрифт</span>
+      <div class="a11y-bar__sizes">
+        <button type="button" class="a11y-size" data-a11y-size="0" aria-label="Размер шрифта 100 процентов">A</button>
+        <button type="button" class="a11y-size" data-a11y-size="1" aria-label="Размер шрифта 125 процентов">A</button>
+        <button type="button" class="a11y-size" data-a11y-size="2" aria-label="Размер шрифта 150 процентов">A</button>
+        <button type="button" class="a11y-size" data-a11y-size="3" aria-label="Размер шрифта 175 процентов">A</button>
+        <button type="button" class="a11y-size" data-a11y-size="4" aria-label="Размер шрифта 200 процентов">A</button>
+      </div>
+    </div>
+    <div class="a11y-bar__group" role="group" aria-label="Цветовая схема">
+      <span class="a11y-bar__label">Цвет</span>
+      <div class="a11y-bar__themes">
+        <button type="button" class="a11y-theme a11y-theme--default" data-a11y-theme="default" aria-label="Стандартная цветовая схема" title="Стандартная"></button>
+        <button type="button" class="a11y-theme a11y-theme--white" data-a11y-theme="white" aria-label="Чёрным по белому" title="Чёрным по белому"></button>
+        <button type="button" class="a11y-theme a11y-theme--dark" data-a11y-theme="dark" aria-label="Белым по чёрному" title="Белым по чёрному"></button>
+      </div>
+    </div>
+    <label class="a11y-images">
+      <input type="checkbox" data-a11y-images checked>
+      <span>Изображения</span>
+    </label>
+    <button type="button" class="a11y-bar__exit" data-a11y-toggle>
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      Обычная версия
+    </button>
+  </div>
+</div>

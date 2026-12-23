@@ -1,0 +1,45 @@
+<div class="modal" id="reader-modal" hidden role="dialog" aria-modal="true" aria-labelledby="reader-title">
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__panel" role="document">
+    <div class="modal__head">
+      <span class="modal__eyebrow" id="reader-eyebrow"></span>
+      <div class="modal__head-actions">
+        <button class="btn btn--ghost btn--sm" type="button" data-reader-print hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-print"></use></svg>
+          <span>Печать</span>
+        </button>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть окно">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+    <div class="modal__scroll" id="reader-scroll" tabindex="0">
+      <h2 class="modal__title" id="reader-title"></h2>
+      <div class="modal__meta" id="reader-meta"></div>
+      <div class="modal__body" id="reader-body"></div>
+      <div class="modal__foot" id="reader-foot"></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="privacy-modal" hidden role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__panel modal__panel--narrow" role="document">
+    <div class="modal__head">
+      <span class="modal__eyebrow">Правовая информация</span>
+      <button class="icon-btn" type="button" data-modal-close aria-label="Закрыть окно">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal__scroll" tabindex="0">
+      <h2 class="modal__title" id="privacy-title">Политика конфиденциальности</h2>
+      <div class="modal__body">
+        <p>Настоящий сайт является демонстрационным концепт-проектом, посвящённым Министерству строительства, архитектуры и жилищно-коммунального хозяйства Республики Дагестан. Сайт не является официальным ресурсом органа государственной власти.</p>
+        <p>Форма электронной приёмной работает в демонстрационном режиме: введённые данные не отправляются на сервер, не сохраняются и не передаются третьим лицам. После нажатия кнопки «Отправить обращение» формируется условный номер регистрации, а введённые сведения остаются только в памяти вашего браузера до закрытия страницы.</p>
+        <p>Сайт не использует системы веб-аналитики и сторонние счётчики. В локальном хранилище браузера (localStorage) сохраняются только настройки версии для слабовидящих: выбранный размер шрифта, цветовая схема и режим отображения изображений. Эти данные не покидают ваше устройство и могут быть удалены очисткой данных сайта в браузере.</p>
+        <p>Для перехода на внешние ресурсы («Госуслуги», сайт Правительства Республики Дагестан, Минстрой России и др.) используются обычные гиперссылки. Ответственность за содержание внешних сайтов и обработку данных на них несёт соответствующий владелец ресурса.</p>
+        <p>Актуальная информация о деятельности ведомства и официальный порядок рассмотрения обращений граждан размещены на официальном сайте Минстроя Дагестана <span class="nowrap">minstroy.e-dag.ru</span>.</p>
+      </div>
+    </div>
+  </div>
+</div>

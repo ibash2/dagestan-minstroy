@@ -1,0 +1,63 @@
+---
+title: Документы — Минстрой Дагестана
+description: Нормативные правовые акты, проекты правовых актов, административные регламенты, формы и образцы документов, открытые данные и протоколы Минстроя Дагестана.
+page: documents
+---
+
+<section class="page-hero">
+  <div class="container page-hero__inner">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a>
+      <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+      <span aria-current="page">Документы</span>
+    </nav>
+    <h1 class="page-hero__title">Документы</h1>
+    <p class="page-hero__lead">Нормативные правовые акты, проекты, административные регламенты, формы обращений и открытые данные министерства.</p>
+    <img class="page-hero__mark" src="assets/img/coat-of-arms.svg" alt="" width="300" height="312" aria-hidden="true">
+  </div>
+</section>
+
+<section class="section section--docs">
+  <div class="container">
+    <div class="doc-toolbar">
+      <div class="chips" id="doc-filters" role="group" aria-label="Категории документов"></div>
+      <div class="doc-toolbar__row">
+        <label class="field-search">
+          <span class="visually-hidden">Поиск по документам</span>
+          <svg class="icon field-search__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input class="field-search__input" id="doc-search" type="search" placeholder="Поиск по названию или номеру" autocomplete="off">
+        </label>
+        <label class="select-wrap">
+          <span class="visually-hidden">Сортировка документов</span>
+          <select class="select" id="doc-sort">
+            <option value="newest">Сначала новые</option>
+            <option value="alphabet">По алфавиту</option>
+          </select>
+          <svg class="icon select-wrap__icon" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+        </label>
+      </div>
+    </div>
+
+    <p class="results-info" id="doc-count" aria-live="polite"></p>
+    <div class="doc-list" id="doc-list"></div>
+
+    <div class="empty-state" id="doc-empty" hidden>
+      <span class="empty-state__icon"><svg class="icon" aria-hidden="true"><use href="#i-doc"></use></svg></span>
+      <h3>Документы не найдены</h3>
+      <p>Попробуйте изменить поисковый запрос или выбрать другую категорию.</p>
+      <button class="btn btn--ghost btn--sm" type="button" id="doc-reset">Сбросить фильтры</button>
+    </div>
+
+    <noscript>
+      <div class="notice">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <p>Для работы поиска, фильтров и просмотра документов включите JavaScript в настройках браузера.</p>
+      </div>
+    </noscript>
+
+    <div class="notice">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <p>Документы на сайте представлены в демонстрационном формате для ознакомления. Актуальные редакции и официальные файлы размещаются на официальном сайте Минстроя Дагестана <span class="nowrap">minstroy.e-dag.ru</span>.</p>
+    </div>
+  </div>
+</section>

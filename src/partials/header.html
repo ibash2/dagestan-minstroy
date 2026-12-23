@@ -1,0 +1,91 @@
+<div class="topbar">
+  <div class="container topbar__inner">
+    <span class="topbar__label"><span class="topbar__dot" aria-hidden="true"></span>Официальный сайт министерства</span>
+    <nav class="topbar__links" aria-label="Государственные ресурсы">
+      <a href="https://glava.e-dag.ru/" target="_blank" rel="noopener">Глава РД</a>
+      <a href="https://e-dag.ru/" target="_blank" rel="noopener">Правительство РД</a>
+      <a href="https://www.gosuslugi.ru/" target="_blank" rel="noopener">Госуслуги</a>
+      <button class="topbar__a11y" type="button" data-a11y-toggle aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>
+        <span>Версия для слабовидящих</span>
+      </button>
+    </nav>
+  </div>
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="container site-header__top">
+    <a class="brand" href="index.html" aria-label="Минстрой Дагестана — на главную">
+      <img class="brand__emblem" src="assets/img/coat-of-arms.svg" alt="Герб Республики Дагестан" width="56" height="58">
+      <span class="brand__text">
+        <span class="brand__title">Минстрой <span>Дагестана</span></span>
+        <span class="brand__sub">Министерство строительства, архитектуры и жилищно-коммунального хозяйства Республики Дагестан</span>
+      </span>
+    </a>
+    <div class="site-header__actions">
+      <button class="search-trigger" type="button" data-search-open aria-label="Открыть поиск по сайту">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <span class="search-trigger__text">Поиск по сайту</span>
+        <kbd class="search-trigger__kbd" aria-hidden="true">/</kbd>
+      </button>
+      <a class="site-header__phone" href="tel:+78722564646">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+        <span>+7 (8722) 56-46-46</span>
+      </a>
+      <a class="btn btn--primary btn--sm site-header__cta" href="contacts.html#appeal">
+        <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
+        <span>Электронная приёмная</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+    </div>
+  </div>
+  <div class="site-header__nav">
+    <div class="container">
+      <nav class="site-nav" aria-label="Основная навигация">
+        {{nav_desktop}}
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-menu__backdrop" data-menu-close></div>
+  <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Меню сайта">
+    <div class="mobile-menu__head">
+      <span class="mobile-menu__title">Меню сайта</span>
+      <button class="icon-btn" type="button" aria-label="Закрыть меню" data-menu-close>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="mobile-menu__scroll">
+      <nav class="mobile-nav" aria-label="Навигация по сайту">
+        {{nav_mobile}}
+      </nav>
+      <div class="mobile-menu__contacts">
+        <a class="mobile-menu__phone" href="tel:+78722564646">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+          +7 (8722) 56-46-46
+        </a>
+        <a href="mailto:minstroi@e-dag.ru">
+          <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+          minstroi@e-dag.ru
+        </a>
+        <p class="mobile-menu__addr">
+          <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+          г. Махачкала, пр. Имама Шамиля, 58
+        </p>
+      </div>
+      <a class="btn btn--primary btn--block" href="contacts.html#appeal">
+        <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
+        Электронная приёмная
+      </a>
+      <div class="socials mobile-menu__socials">
+        <a class="social social--vk" href="https://vk.com/minstroy_rd" target="_blank" rel="noopener" aria-label="Минстрой Дагестана во ВКонтакте">VK</a>
+        <a class="social social--tg" href="https://t.me/minstroyrd" target="_blank" rel="noopener" aria-label="Минстрой Дагестана в Telegram">TG</a>
+        <a class="social social--ok" href="https://ok.ru/group/70000004234393" target="_blank" rel="noopener" aria-label="Минстрой Дагестана в Одноклассниках">OK</a>
+      </div>
+    </div>
+  </div>
+</div>

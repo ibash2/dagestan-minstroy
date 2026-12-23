@@ -1,0 +1,28 @@
+<div class="search-modal" id="search-modal" hidden role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+  <div class="search-modal__backdrop" data-search-close></div>
+  <div class="search-modal__panel">
+    <div class="search-modal__head">
+      <h2 id="search-modal-title">Поиск по сайту</h2>
+      <button class="icon-btn" type="button" data-search-close aria-label="Закрыть поиск">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <form class="search-form" role="search" autocomplete="off">
+      <svg class="icon search-form__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+      <input class="search-form__input" id="search-input" type="search" name="q" placeholder="Например: чистая вода, жильё, документы" aria-label="Поисковый запрос" aria-controls="search-results" autocomplete="off">
+      <button class="search-form__clear" type="button" data-search-clear aria-label="Очистить запрос" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </form>
+    <div class="search-modal__hints" id="search-hints">
+      <span class="search-modal__hint-label">Популярные запросы:</span>
+      <button type="button" class="chip chip--ghost" data-search-suggest="жильё">Жильё</button>
+      <button type="button" class="chip chip--ghost" data-search-suggest="чистая вода">Чистая вода</button>
+      <button type="button" class="chip chip--ghost" data-search-suggest="благоустройство">Благоустройство</button>
+      <button type="button" class="chip chip--ghost" data-search-suggest="документы">Документы</button>
+      <button type="button" class="chip chip--ghost" data-search-suggest="обращение">Обращение</button>
+    </div>
+    <div class="search-results" id="search-results" aria-live="polite"></div>
+    <p class="search-modal__tip">Поиск работает по разделам сайта, новостям и документам.</p>
+  </div>
+</div>

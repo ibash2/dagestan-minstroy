@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#0a2a55">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('minstroy-a11y') || 'null');
+        if (s && s.enabled) {
+          var d = document.documentElement;
+          var sizes = [16, 20, 24, 28, 32];
+          d.classList.add('a11y');
+          d.setAttribute('data-a11y-size', String(s.size || 0));
+          d.setAttribute('data-a11y-theme', s.theme || 'default');
+          d.setAttribute('data-a11y-images', s.images === 'off' ? 'off' : 'on');
+          d.style.fontSize = sizes[s.size || 0] + 'px';
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="{{page}}">
+{{sprite}}
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+{{a11y_bar}}
+{{header}}
+<main id="main">
+{{content}}
+</main>
+{{footer}}
+{{search}}
+{{modals}}
+<button class="to-top" type="button" aria-label="Наверх" data-to-top>
+  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+</button>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+---
+title: Новости — Минстрой Дагестана
+description: Новости и объявления Министерства строительства, архитектуры и жилищно-коммунального хозяйства Республики Дагестан: строительство, ЖКХ, городская среда, конкурсы и официальная информация.
+page: news
+---
+
+<section class="page-hero">
+  <div class="container page-hero__inner">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a>
+      <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+      <span aria-current="page">Новости</span>
+    </nav>
+    <h1 class="page-hero__title">Новости</h1>
+    <p class="page-hero__lead">Официальные новости, разъяснения и объявления министерства: строительство, жилищно-коммунальное хозяйство, городская среда и конкурсные процедуры.</p>
+    <img class="page-hero__mark" src="assets/img/coat-of-arms.svg" alt="" width="300" height="312" aria-hidden="true">
+  </div>
+</section>
+
+<section class="section section--news-page">
+  <div class="container">
+    <div class="news-toolbar">
+      <div class="chips" id="news-filters" role="group" aria-label="Фильтр новостей по категориям"></div>
+      <label class="field-search">
+        <span class="visually-hidden">Поиск по новостям</span>
+        <svg class="icon field-search__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <input class="field-search__input" id="news-search" type="search" placeholder="Поиск по новостям" autocomplete="off">
+      </label>
+    </div>
+
+    <div id="news-featured"></div>
+    <p class="results-info" id="news-count" aria-live="polite"></p>
+    <div class="cards-grid cards-grid--3 cards-grid--news" id="news-grid"></div>
+
+    <div class="empty-state" id="news-empty" hidden>
+      <span class="empty-state__icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+      <h3>Ничего не найдено</h3>
+      <p>Попробуйте изменить поисковый запрос или выбрать другую категорию.</p>
+      <button class="btn btn--ghost btn--sm" type="button" id="news-reset">Сбросить фильтры</button>
+    </div>
+
+    <div class="load-more-wrap">
+      <button class="btn btn--ghost" type="button" id="news-load-more" hidden>
+        <span>Показать ещё</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+      </button>
+    </div>
+
+    <noscript>
+      <div class="notice">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <p>Для отображения новостей и работы фильтров включите JavaScript в настройках браузера.</p>
+      </div>
+    </noscript>
+
+    <div class="notice">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <p>Материалы подготовлены по данным официального сайта Минстроя Дагестана. Демонстрационная версия сайта может содержать неполные тексты публикаций.</p>
+    </div>
+  </div>
+</section>
